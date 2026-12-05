@@ -1,24 +1,9 @@
-# Hi, I'm ghstnte 👾
+### Hi, I'm ghstnte 👾
 
-I'm a self-taught developer in the middle of a career change, working my way into software and AI engineering.
+I'm a self-taught developer making the jump into software and AI engineering, currently working through Harvard's CS50, linear algebra, and machine learning.
 
-### What I'm focused on
-- Transitioning into software engineering and AI engineering
-- Building strong programming fundamentals in Python and C
-- Retrieval-augmented generation, AI agents, and evaluating LLMs
-
-### Currently learning
-- Harvard CS50x: Introduction to Computer Science
-- Harvard CS50P: Introduction to Programming with Python
-- Linear algebra
-- Machine learning
-
-### Tools I use
-Python · C · TypeScript · Git · Linux · Grok Bot · Hermes · herdr
-
-### Outside the editor
-In my spare time, I enjoy playing video games, tinkering with my homelab, and reading about software craft.
-
----
+I'm most interested in retrieval, AI agents, and evaluating LLMs, and I learn by building things from the ground up.
 
 Always happy to connect with people who are building and learning in AI.
+
+- X: [@ghstnte](https://x.com/ghstnte)
